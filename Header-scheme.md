@@ -1,6 +1,6 @@
-There is currently a poor separation of public and private headers. hdf4.h is the main library header file and including it brings in a number of other HDF4 header files, some of which are (theoretically) not supposed to be public. CMake deploys every header file in the repository. The Autotools deploy most of them.
-
 # /hdf/src
+
+There is currently a poor separation of public and private headers. hdf.h is the main library header file and including it brings in a number of other HDF4 header files, some of which are (theoretically) not supposed to be public. CMake deploys every header file in the repository. The Autotools deploy most of them.
 
 ## OLD (4.2 and earlier)
 
