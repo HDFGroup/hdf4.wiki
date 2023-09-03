@@ -13,6 +13,8 @@ The current scheme is as follows:
 
 ## NEW (4.3 and later)
 
+Starting in HDF4 4.3.0, we are making an effort to better differentiate between public and private symbols.
+
 * The public header of a component foo is named foo.h
 * An internal header for use in other parts of the library is named foo_internal.h
 * A private header for use in a component is named foo_private.h
