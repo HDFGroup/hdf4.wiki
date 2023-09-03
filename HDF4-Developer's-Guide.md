@@ -1,3 +1,3 @@
 This is where we'll document helpful tips for maintaining the HDF4 library.
 
-[Header Scheme]
+[[Header Scheme]](https://github.com/HDFGroup/hdf4/wiki/Header-scheme)
