@@ -10,7 +10,7 @@ The current scheme is as follows:
 
 * The "main" header for a component foo is named foo.h, regardless of whether it's private or public.
 * An "internal API" header intended for use by other parts of the HDF4 library is named "fooi.h" (i = internal). In practice, these are generally deployed as if they were public.
-* Symbols private to a component are protected by an ifdef like FOO_MASTER or _FOO_MAIN_ in the main header.
+* Symbols private to a component are protected by an ifdef like `FOO_MASTER` or `_FOO_MAIN_` in the main header.
 * Most of the public API calls are declared in hproto.h
 
 ## NEW (4.3 and later)
